@@ -1,0 +1,37 @@
+LTBookmarkManager — Terms of Use
+DRAFT — pending redistribution review and release approval
+Developer: LazyTomorrow (GitHub developer alias)
+Distribution: GitHub Public Beta
+Effective date: [Public release date]
+
+1. Permission to use
+LTBookmarkManager is provided free of charge for personal use, professional work and internal business operations. Individuals and organizations may install and use the application for their own purposes, including income-generating activities.
+
+Without prior written authorization from the developer, users may not sell, rent, sublicense, commercially redistribute, rebrand for distribution, bundle with commercial products or services, or otherwise monetize the distribution of LTBookmarkManager itself. Users may recommend the application and direct others to its official distribution page. These restrictions apply to LTBookmarkManager as a complete application and do not restrict rights independently granted under applicable third-party licenses or applicable law.
+
+2. Beta software
+The application may contain defects, experience interruptions, or cause unintended changes or data loss. Export your bookmarks before testing and maintain appropriate backups. Changes may propagate to other devices through Brave Sync.
+
+3. Responsible use
+Use only browser profiles, systems and content that you are authorized to manage. Keep pairing codes and local application data private.
+
+4. Third-party software
+Third-party components remain subject to their own licenses. Notices are available through Legal & About and THIRD_PARTY_NOTICES.txt.
+
+5. Microsoft components and runtime prerequisites
+LTBookmarkManager requires a compatible Microsoft Visual C++ x64 Runtime installed separately on the user's computer. The standalone runtime DLLs VCRUNTIME140.dll and VCRUNTIME140_1.dll are not included in the new distribution. If installation or repair is required, obtain the runtime directly from Microsoft at https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/. LTBookmarkManager does not automatically download or install it.
+
+Microsoft Distributable Code embedded in bundled third-party components remains subject to applicable Microsoft licensing and redistribution conditions. Users and authorized distributors must not remove or alter applicable Microsoft copyright, trademark, patent or other proprietary notices; use Microsoft's trademarks in a manner suggesting Microsoft origin, sponsorship or endorsement; distribute Microsoft Distributable Code for use on platforms outside those permitted by Microsoft; or include it in malicious, deceptive or unlawful programs. Users must not reverse engineer, decompile, disassemble or modify Microsoft components except where permitted by applicable law or applicable licensing terms.
+
+Any authorized further distribution must comply with applicable Microsoft requirements, including requiring distributors and external end users to agree to terms that protect Microsoft Distributable Code at least as much as Microsoft's applicable requirements. Microsoft components are provided as is, without warranties from Microsoft to the extent permitted by applicable law. Applicable Microsoft limitations of liability remain in effect. These conditions apply specifically to Microsoft components and do not supersede independent licensing rights granted for other third-party software.
+
+6. Warranty and liability
+To the extent permitted by applicable law, the application is provided as is, without express or implied warranties, including merchantability, fitness for a particular purpose and noninfringement. To the extent permitted by applicable law, the developer is not liable for damages arising from use of or inability to use the application. Nothing excludes liability or consumer protections that cannot lawfully be excluded.
+
+7. Updates and availability
+Updates, support and continued availability are not guaranteed. Future releases or separately distributed editions may have different features or terms.
+
+8. Independence and support
+LTBookmarkManager is independently developed and is not affiliated with or endorsed by Brave Software or Microsoft. General support and bug reports may be submitted at https://github.com/LazyTomorrow/LTBookmarkManager/issues. Do not include private bookmarks, pairing codes or sensitive application data in public reports.
+
+For confidential privacy or security concerns and licensing inquiries, contact LazyTomorrow.dev@proton.me. If private vulnerability reporting is enabled on the official GitHub repository, security reports may also be submitted through its Security tab. Share only information necessary to investigate the issue; never send pairing codes or passwords.

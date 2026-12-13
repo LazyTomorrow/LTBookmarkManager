@@ -1,0 +1,31 @@
+LTBookmarkManager — Privacy Policy
+DRAFT — pending release approval
+Developer: LazyTomorrow (GitHub developer alias)
+Distribution: GitHub Public Beta
+Effective date: [Public release date]
+
+1. Local-first operation
+The application does not require a publisher-operated account or cloud storage service. No publisher telemetry or remote bookmark upload service is implemented in the reviewed application code.
+
+2. Local application data
+The desktop application and unpacked Brave extension exchange bookmark information through an authenticated localhost WebSocket. The extension reads and edits bookmarks using Brave's bookmark API. Local data may include bookmarks, settings, pairing information, pending edits, recycle-bin records, cached images, failure history and migration or update backups. The extension retains pairing information and operation history in browser local storage. The application data folder is accessible through the menu. A per-installation AppData fallback may be used with approval.
+
+3. Website thumbnails
+Automatic website thumbnails are disabled for new installations until the user grants permission. Automatic and manual web captures visit eligible bookmarked HTTPS websites using an isolated Brave session without reusing existing Brave login cookies. Websites and third-party resources may receive ordinary network request information such as IP addresses. Generated thumbnails are stored locally. Visible-tab captures may contain private page content. File and clipboard thumbnail submissions are local operations. Network filtering is not an operating-system sandbox or a guarantee against all traffic. Disable automatic thumbnails to stop new automatic visits; active captures may finish. Manual web captures remain available.
+
+4. Updates and external services
+The application contacts GitHub for release metadata and downloads approved updates. Brave, Brave Sync, GitHub and websites have independent privacy practices. Bookmark changes may propagate through Brave Sync if enabled.
+
+The launcher and updater check the locally installed Microsoft Visual C++ Runtime for compatibility. The prerequisite check does not transmit information to the developer. If installation or repair is required, users are directed to Microsoft's official download page. LTBookmarkManager does not automatically download or install the runtime. Microsoft's websites and installers have their own terms and privacy practices.
+
+5. Local data retention
+Recycle-bin records persist until cleared through the application's controls. Legacy data, cached images, pending edits and update backups may remain locally. Closing or removing the application does not necessarily delete stored data. Review the data folder and backups before deleting files; do not delete pending edits without understanding the consequences.
+
+6. Optional diagnostics
+Internal thumbnail diagnostics are disabled by default. When explicitly enabled, bounded local logs may contain hostnames, peer IP addresses, capture times and outcomes. These may reveal browsing activity. Keep logs private and delete them when no longer needed.
+
+7. Application preferences and consent
+Thumbnail preferences and acceptance of the applicable Terms of Use are stored locally. Accepting the Terms of Use does not grant permission for automatic website captures.
+
+8. Contact and support
+General questions may be submitted at https://github.com/LazyTomorrow/LTBookmarkManager/issues. Do not submit private bookmarks, pairing codes, sensitive screenshots or unredacted diagnostic files in public reports. For confidential privacy or security concerns and licensing inquiries, contact LazyTomorrow.dev@proton.me. If private vulnerability reporting is enabled on the official GitHub repository, security reports may also be submitted through its Security tab. Share only information necessary to investigate the issue; never send pairing codes or passwords. Correspondence and necessary information voluntarily supplied in reports may be retained to investigate and respond to the issue. Email and GitHub reports are subject to the respective service providers' privacy practices. Ordinary email is not necessarily end-to-end encrypted.
