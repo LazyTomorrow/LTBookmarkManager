@@ -1,8 +1,7 @@
 LTBookmarkManager — Privacy Policy
-DRAFT — pending release approval
 Developer: LazyTomorrow (GitHub developer alias)
 Distribution: GitHub Public Beta
-Effective date: [Public release date]
+Effective date: Date of first public distribution of LTBookmarkManager v0.5.0.
 
 1. Local-first operation
 The application does not require a publisher-operated account or cloud storage service. No publisher telemetry or remote bookmark upload service is implemented in the reviewed application code.
