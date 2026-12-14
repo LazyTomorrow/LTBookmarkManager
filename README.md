@@ -23,7 +23,7 @@ LTBookmarkManager v0.5.0 is the first public beta. This release is intended for 
 
 ## Installation
 
-1. Download the Windows x64 ZIP from [GitHub Releases](https://github.com/LazyTomorrow/LTBookmarkManager/releases). Compare its SHA-256 checksum with the published release checksum.
+1. Download the Windows x64 ZIP from [GitHub Releases](https://github.com/LazyTomorrow/LTBookmarkManager/releases). Optional: verify the download using the published SHA-256 checksum.
 2. Extract the entire ZIP to a permanent folder you own. Do not move the runtime or extension separately.
 3. Run `Launch LTBookmarkManager.bat`. If prompted, install or repair the required runtime from Microsoft and relaunch.
 4. Review the Terms of Use and choose your thumbnail preference.
@@ -39,7 +39,7 @@ The application is designed for local-first operation without a publisher-operat
 
 ## Terms and licensing
 
-The beta is free for personal use, professional work and internal business operations, including income-generating activities. Unauthorized commercial distribution, resale and commercial bundling are restricted, subject to applicable law and independent third-party licensing rights. See the [Terms of Use](TERMS_OF_USE.txt). Third-party license notices accompany the compiled release. This is a binary distribution repository, not the application source repository.
+LTBookmarkManager is available free of charge, subject to the Terms of Use. Unauthorized commercial distribution, resale and commercial bundling are restricted, subject to applicable law and independent third-party licensing rights. See the [Terms of Use](TERMS_OF_USE.txt). Third-party license notices accompany the compiled release. This is a binary distribution repository, not the application source repository.
 
 ## Support
 
