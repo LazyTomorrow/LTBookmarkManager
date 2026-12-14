@@ -4,7 +4,7 @@ A Windows desktop bookmark manager for Brave, developed independently by LazyTom
 
 ## Development status
 
-The first public beta (v0.5.0) is in preparation. **Downloads are not yet available.** The documentation below describes the intended release and remains subject to final validation.
+LTBookmarkManager v0.5.0 is the first public beta. This release is intended for early adopters and is available free of charge.
 
 ## Features
 
@@ -21,9 +21,9 @@ The first public beta (v0.5.0) is in preparation. **Downloads are not yet availa
 - Brave browser for bookmark synchronization and web thumbnail capture.
 - No separate Python installation required.
 
-## Installation (planned)
+## Installation
 
-1. Download the Windows x64 ZIP from [GitHub Releases](https://github.com/LazyTomorrow/LTBookmarkManager/releases) once available. Compare its SHA-256 checksum with the published release checksum.
+1. Download the Windows x64 ZIP from [GitHub Releases](https://github.com/LazyTomorrow/LTBookmarkManager/releases). Compare its SHA-256 checksum with the published release checksum.
 2. Extract the entire ZIP to a permanent folder you own. Do not move the runtime or extension separately.
 3. Run `Launch LTBookmarkManager.bat`. If prompted, install or repair the required runtime from Microsoft and relaunch.
 4. Review the Terms of Use and choose your thumbnail preference.
@@ -31,7 +31,7 @@ The first public beta (v0.5.0) is in preparation. **Downloads are not yet availa
 
 Export your bookmarks before testing and preferably start with a disposable Brave profile. Bookmark changes may propagate through Brave Sync. Keep pairing codes and local data private. Only one desktop instance/profile should be connected at a time. Follow the packaged README for migration, updates and recovery.
 
-The planned beta is unsigned and Windows may display a security warning. Verify the download source and checksum; a checksum alone does not prove software is safe. Do not disable security protections to run the application.
+The beta is unsigned and Windows may display a security warning. Verify the download source and checksum; a checksum alone does not prove software is safe. Do not disable security protections to run the application.
 
 ## Privacy and network access
 
@@ -39,7 +39,7 @@ The application is designed for local-first operation without a publisher-operat
 
 ## Terms and licensing
 
-The planned beta is free for personal use, professional work and internal business operations, including income-generating activities. Unauthorized commercial distribution, resale and commercial bundling are restricted, subject to applicable law and independent third-party licensing rights. See the [Terms of Use](TERMS_OF_USE.txt). Third-party license notices accompany the compiled release. This is a binary distribution repository, not the application source repository.
+The beta is free for personal use, professional work and internal business operations, including income-generating activities. Unauthorized commercial distribution, resale and commercial bundling are restricted, subject to applicable law and independent third-party licensing rights. See the [Terms of Use](TERMS_OF_USE.txt). Third-party license notices accompany the compiled release. This is a binary distribution repository, not the application source repository.
 
 ## Support
 

@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-The first public beta is not yet available. Once released, security fixes will be prioritized for the latest publicly distributed version. No fixed support period or response-time guarantee is offered.
+Security fixes will be prioritized for the latest publicly distributed version. No fixed support period or response-time guarantee is offered.
 
 ## Reporting a vulnerability
 
